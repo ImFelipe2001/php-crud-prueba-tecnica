@@ -1,7 +1,7 @@
 
 ## Instalación / Ejecución en XAMPP
 1. Inicia Apache y MySQL desde el panel de XAMPP.
-2. Copia la carpeta `prueba-tecnica-crud` a `C:\xampp\htdocs\`.
+2. Copia la carpeta del proyecto a `C:\xampp\htdocs\`.
 3. Importa el archivo `schema.sql` en phpMyAdmin:
    - Abre `http://localhost/phpmyadmin`
    - Ve a la pestaña **Importar**, selecciona `schema.sql` y ejecuta.
