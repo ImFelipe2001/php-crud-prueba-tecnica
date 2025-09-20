@@ -1,0 +1,13 @@
+
+body { 
+    background:#f8f9fa; 
+}
+.table td, .table th { 
+    vertical-align: middle; 
+}
+.container { 
+    max-width: 980px; 
+}
+.invalid-feedback.d-block { 
+    display: none; 
+} 
